@@ -373,7 +373,7 @@
 <div class="cell border-box-sizing text_cell rendered" id="cell-id=e88cea66"><div class="prompt input_prompt">
 </div><div class="inner_cell">
 <div class="text_cell_render border-box-sizing rendered_html">
-<h2 id="From-reconstruction-to-representation:-a-linear-probe">From reconstruction to representation: a linear probe<a class="anchor-link" href="#From-reconstruction-to-representation:-a-linear-probe">¶</a></h2><p>After pretraining, discard everything but the <strong>encoder</strong>, exactly as Lessons 50 and 51 kept only the trained encoder/teacher but discarded the contrastive/distillation machinery around it. Feed <em>every</em> patch to the encoder at once (no masking, <code>mask_ratio=0</code> at evaluation time), average-pool its output into one feature vector per image, and train a linear probe on a handful of labeled examples.</p>
+<h2 id="From-reconstruction-to-representation:-a-linear-probe">From reconstruction to representation: a linear probe<a class="anchor-link" href="#From-reconstruction-to-representation:-a-linear-probe">¶</a></h2><p>After pretraining, discard everything but the <strong>encoder</strong>, exactly as Lessons 50 and 51 kept only the trained encoder/teacher but discarded the contrastive/distillation machinery around it. Feed <em>every</em> patch to the encoder at once (no masking, <code>mask_ratio=0</code> at evaluation time), average-pool its output into one feature vector per image, and train a <strong>linear probe</strong> (Lesson 38's frozen-backbone pattern) — a single linear classifier on top of the frozen, pretrained features — on a handful of labeled examples.</p>
 </div>
 </div>
 </div>
